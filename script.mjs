@@ -1,29 +1,33 @@
-let percentage = prompt("Enter Your Number")
+function Calculate() {
+    let percentage = document.getElementById("percentage").value
 
-if (percentage > 100) {
-    alert("Invalid Number")
-}
-else if (percentage < 0) {
-    alert("Invalid Number")
-}
-else if (percentage >= 80) {
-    alert("A+ Grade")
-}
-else if (percentage >= 70) {
-    alert("A Grade")
-}
-else if (percentage >= 60) {
-    alert("B Grade")
-}
-else if (percentage >= 50) {
-    alert("C Grade")
-}
-else if (percentage >= 40) {
-    alert("D Grade")
-}
-else if (percentage >= 33) {
-    alert("E Grade")
-}
-else if (percentage <= 32) {
-    alert("Unfortunately You're failed")
+    result = ""
+
+    if (percentage > 100 || percentage < 0){
+        result = "Percentage not found"
+    }
+
+    else if (percentage >= 80){
+        result = "A+ grade"
+    }
+    else if (percentage >= 70){
+        result="A grade"
+    }
+    else if (percentage >= 60){
+        result="B grade"
+    }
+    else if (percentage >= 50){
+        result="C grade"
+    }
+    else if (percentage >= 40){
+        result="D grade"
+    }
+    else if (percentage >= 33){
+        result="E grade"
+    }
+    else{
+        result="fAILED"
+    }
+
+    document.getElementById("output").innerText = result
 }
